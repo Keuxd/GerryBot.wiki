@@ -8,7 +8,7 @@ Ex: 1d20, 10d8, 99d99(max)
 Sends a nHentai of the numbers given as an embed message.
 
 ### !runa *champion* *role*
-Sends a processed image with the most common rune pages for this champion in league. 
+Sends a processed image with the most common rune pages for the given champion.
 
 ### !build *champion* *role*
-Sends a processed image with the most popular builds for this champion in league.
+Sends a processed image with the most popular builds for the given champion.
