@@ -34,4 +34,4 @@ Sends a "bóbleis" meme.
 Sends an embed message with a random nHentai.
 
 ### !henta
-Sends an embed message with the daily nHentai.
+Sends an embed message with the nHentai of the day.
