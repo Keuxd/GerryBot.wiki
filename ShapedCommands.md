@@ -1,4 +1,3 @@
-# Shaped Commands
 **They are commands that use only one argument.**
 
 ### !comandos
