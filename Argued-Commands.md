@@ -11,4 +11,4 @@ Sends a nHentai of the numbers given as an embed message.
 Sends a processed image with the most common rune pages for the given champion.
 
 ### !build *champion* *role*
-Sends a processed image with the most popular builds for the given champion.
+Sends a processed image with the most popular builds for the given champion and the skill leveling priority.
