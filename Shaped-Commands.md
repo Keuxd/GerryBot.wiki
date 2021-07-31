@@ -13,7 +13,7 @@ In order to get the host time it will send the application local time as message
 Sends an image about how cheap twitch prime is.
 
 ### !yo
-Sends an 'oporra' message.
+Sends an "oporra" message.
 
 ### wendy
 Sends an "OwO".
