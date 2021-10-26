@@ -15,6 +15,7 @@ Sends a processed image with the most popular builds for the given champion and 
 
 ### !favorites *id* or *@mention*
 Returns an instance of !hn but with all the favorites of the user mentioned or the id sent.
+ The id is the author id that you can copy with dev mode enabled.
 
 ### !hentime *xx:xx*
 It'll set the time that Gerry will send !henta, it needs 24h to update in average case.
