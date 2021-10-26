@@ -12,3 +12,9 @@ Sends a processed image with the most common rune pages for the given champion.
 
 ### !build *champion* *role*
 Sends a processed image with the most popular builds for the given champion and the skill leveling priority.
+
+### !favorites *id* or *@mention*
+Returns an instance of !hn but with all the favorites of the user mentioned or the id sent.
+
+### !hentime *xx:xx*
+It'll set the time that Gerry will send !henta, it needs 24h to update in average case.
