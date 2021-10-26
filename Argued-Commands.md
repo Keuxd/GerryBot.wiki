@@ -1,8 +1,8 @@
 **They are commands that use more than one argument.**
 
 ### Dice roller
-Rolls dices at a limit of 99 sides and amount, sends result as an embed message, the syntax is basically 'd' between numbers.
-Ex: 1d20, 10d8, 99d9999(max)
+Rolls dices at a limit of 99 sides and amount, sends result as an embed message.
+Ex: d20, d100, 1d20, 10d8, 99d9999(max)
 
 ### !hn *numbers*
 Sends a nHentai of the numbers given as an embed message.
